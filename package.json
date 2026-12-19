@@ -1,0 +1,12 @@
+{
+  "name": "abhigyan-html",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A collection of standalone HTML projects and web development experiments by Abhigyan Sutar.",
+  "author": "Abhigyan Sutar",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000",
+    "start:windows": "py -m http.server 8000"
+  }
+}
